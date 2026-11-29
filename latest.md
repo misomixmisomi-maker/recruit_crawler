@@ -1,6 +1,6 @@
 # Latest collection
 
-Checked: 2026-11-29T09:01:46.348041+09:00
+Checked: 2026-11-29T12:43:06.444719+09:00
 
 Search candidates only; not verified recommendations.
 
@@ -25,6 +25,7 @@ Search candidates only; not verified recommendations.
 | saramin | (주)세토웍스 | [[신입/경력] 이커머스 / 상세페이지콘텐츠 디자이너](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55322218) | 서울 강남구 | 경력무관 | 내일마감 | not_checked |
 | saramin | (주)드리븐 | [[DRIVEN]콘텐츠 디자이너신입](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55629555) | 서울 강남구 | 신입 | ~ 01/19(화) | not_checked |
 | saramin | (주)모먼트디자인 | [[메이드모먼/더나인몰]콘텐츠 디자이너정규직 모집](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55677191) | 서울 성동구 | 신입·경력 | ~ 12/20(일) | not_checked |
+| saramin | (주)앱솔브랩 | [[셀리맥스] BX콘텐츠 디자이너파트타이머 채용](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55680293) | 서울 강남구 | 신입 | ~ 12/10(목) | not_checked |
 | saramin | (주)앱솔브랩 | [[셀리맥스]콘텐츠 디자이너파트타이머 채용](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55680446) | 서울 강남구 | 경력무관 | ~ 12/10(목) | not_checked |
 | saramin | 애경산업(주) | [메이크업콘텐츠 디자이너(계약직)](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55522615) | 서울 마포구 | 경력무관 | 상시채용 | not_checked |
 | saramin | 비에이티(주) | [콘텐츠 디자이너](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=54822511) | 서울 강남구 | 경력무관 | 내일마감 | not_checked |
@@ -109,7 +110,6 @@ Search candidates only; not verified recommendations.
 | saramin | (주)아티스트앤스튜디오 | [[인플루언서 마케팅] 크리에이터 파트너십 담당자 (신입)](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55687819) | 서울 마포구 | 신입 | ~ 12/21(월) | not_checked |
 | saramin | 쇼미디어 | [[쇼미디어] 공연·뮤지컬 홍보영상제작 PD 채용형 인턴 모집](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55395135) | 서울 서초구 | 신입·경력 | 채용시 | not_checked |
 | saramin | (주)아이센스에프앤비 | [[프랜차이즈 본사] 브랜드 크리에이터/인플루언서 채용](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55690424) | 서울 구로구 | 경력무관 | ~ 12/27(일) | not_checked |
-| saramin | (주)아이아이컴바인드 | [[NUDAKE/Nuflaat] 콘텐츠 크리에이터](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55554760) | 서울 성동구 | 경력무관 | ~ 01/11(월) | not_checked |
 | saramin | (주)빅픽처팀 | [[빅픽처팀]  콘텐츠(숏폼) 디자이너 채용 (신입/경력)](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55646848) | 서울 강남구 | 신입·경력 | ~ 12/23(수) | not_checked |
 | saramin | (주)아이엠씨코퍼레이션 | [브랜드, 콘텐츠 마케팅 담당자 채용 (디자인+숏폼편집 필수, AI)](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55546072) | 서울 영등포구 | 경력무관 | ~ 01/10(일) | not_checked |
 | saramin | (주)파인더코퍼레이션 | [디자이너/마케터/MD 각 부문 채용](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55524572) | 서울 강서구 | 신입·경력 | ~ 12/09(수) | not_checked |
