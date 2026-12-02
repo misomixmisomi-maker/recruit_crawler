@@ -1,24 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T09:03:11.924750+09:00",
-  "status": "partial",
+  "generated_at": "2026-12-03T03:11:47.515695+09:00",
+  "status": "collected",
   "sources": [
     {
       "source": "saramin",
-      "collected": 0,
-      "requests_ok": 0,
-      "status": "error",
-      "errors": [
-        {
-          "keyword": "콘텐츠 디자이너",
-          "error": "HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded with url: /zf_user/search/get-recruit-list?searchType=search&recruitPage=1&recruitSort=relation&recruitPageCount=40&searchword=%EC%BD%98%ED%85%90%EC%B8%A0+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&search_optional_item=y&search_done=y&panel_count=y&preview=y&mainSearch=n (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.saramin.co.kr', port=443) at 0x7fdd1e95df40>, 'Connection to www.saramin.co.kr timed out. (connect timeout=8)'))",
-          "checked_at": "2026-12-02T09:02:58.318376+09:00"
-        }
-      ]
+      "collected": 428,
+      "requests_ok": 12,
+      "status": "ok",
+      "errors": []
     },
     {
       "source": "jobkorea",
-      "collected": 111,
+      "collected": 112,
       "requests_ok": 6,
       "status": "ok",
       "errors": [],
@@ -26,9 +20,9 @@
     }
   ],
   "counts": {
-    "collected": 111,
-    "candidates": 25,
-    "excluded": 86,
+    "collected": 540,
+    "candidates": 132,
+    "excluded": 408,
     "verified_recommendations": 0
   },
   "verification_note": "검색후보 및 상세 근거. 필수조건·업무 유사성은 브리핑에서 검증. 경로 미조회."
