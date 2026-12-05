@@ -1,10 +1,10 @@
 # Latest collection
 
-Checked: 2026-12-05T09:05:08.507294+09:00
+Checked: 2026-12-05T13:16:19.547035+09:00
 
 Search candidates only; not verified recommendations.
 
-- saramin: ok, 433 collected
+- saramin: ok, 436 collected
 - jobkorea: ok, 115 collected
 
 | Platform | Company | Job | Region | Career | Deadline | Detail |
@@ -45,7 +45,6 @@ Search candidates only; not verified recommendations.
 | saramin | (주)케이바이오메디 | [[케이바이오메디] 브랜드콘텐츠 디자이너](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55507399) | 서울 강서구 | 경력무관 | 내일마감 | not_checked |
 | saramin | (주)팍스베이프 | [(주)팍스베이프에서 웹디자인·AI 영상콘텐츠 디자이너를 찾고 있어요](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55667926) | 서울 서초구 | 경력무관 | ~ 12/25(금) | not_checked |
 | saramin | (주)고지식바이오 | [[인하우스 뷰티 브랜드] 콘텐츠디자이너](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55692508) | 서울 금천구 | 경력무관 | ~ 12/27(일) | not_checked |
-| saramin | (주)막시무스코리아 | [(주)막시무스코리아에서 웹디자인·AI 영상콘텐츠 디자이너를 찾고 있어요](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55667876) | 서울 서초구 | 경력무관 | ~ 12/25(금) | not_checked |
 | saramin | (주)브랜드디스튜디오 | [브랜드디 디자이너 모집 (그래픽디자인/시각디자인/미디어아트)](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55707480) | 서울 금천구 | 신입·경력 | ~ 12/30(수) | not_checked |
 | saramin | (주)벤처리스트 | [[뷰티 브랜드]브랜드 디자이너채용의 건 (패키지/그래픽)](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55430275) | 서울 용산구 | 경력무관 | ~ 12/28(월) | not_checked |
 | saramin | (주)플레이비 | [브랜드 웹디자이너 신입 및 경력 추가 채용](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55705693) | 서울 송파구 | 신입·경력 | ~ 12/30(수) | not_checked |
@@ -64,7 +63,6 @@ Search candidates only; not verified recommendations.
 | saramin | 마우솔레움 | [[마우솔레움] 패션브랜드 디자이너신입 채용](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55524447) | 서울 강남구 | 신입·경력 | ~ 12/09(수) | not_checked |
 | saramin | (주)유니트플레이 | [[유니트플레이] SNS채널&브랜드 디자이너채용 공고](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55688518) | 서울 용산구 | 경력무관 | ~ 12/18(금) | not_checked |
 | saramin | 주식회사 모리아타운 | [(주)모리아타운 AX브랜드 디자이너신입/경력 모집 공고](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55658536) | 서울 송파구 | 신입·경력 | 채용시 | not_checked |
-| saramin | (주)팀씨 | [패션브랜드 웹디자이너/물류(배송)/CS/MD/리터칭/마켓팅관리모집](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55653115) | 서울 구로구 | 경력무관 | ~ 01/23(토) | not_checked |
 | saramin | 루쿠쿠(주) | [글로벌커머스 디자이너채용](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55744064) | 서울 송파구 | 경력무관 | ~ 01/02(토) | not_checked |
 | saramin | (주)그린랩스 | [[그린랩스]커머스 디자이너(단기 계약직) 채용](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55734235) | 서울 용산구 | 신입·경력 | 채용시 | not_checked |
 | saramin | (주)마켓에이 | [(주)마켓에이 이커머스팀 디자이너(AI이미지생성+발주관리) 채용](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55716404) | 서울 성동구 | 경력무관 | ~ 12/31(목) | not_checked |
@@ -91,6 +89,7 @@ Search candidates only; not verified recommendations.
 | saramin | (주)아이아이컴바인드 | [[GENTLE MONSTER] AI 시네마틱 컨셉 비주얼 디자이너](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55648244) | 서울 성동구 | 경력무관 | ~ 01/22(금) | not_checked |
 | saramin | (주)마바산업 | [[현대자동차 협력사 (주)마바산업]서울 AI기반제품디자이너 공고](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55607125) | 서울 강남구 | 신입·경력 | ~ 12/23(수) | not_checked |
 | saramin | (주)라온스퀘어 | [AI 기반 모션 그래픽 디자이너 (신입/경력) 채용공고](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55632537) | 서울 성동구 | 경력무관 | ~ 12/20(일) | not_checked |
+| saramin | (주)막시무스코리아 | [(주)막시무스코리아에서 웹디자인·AI 영상 콘텐츠 디자이너를 찾고 있어요](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55667876) | 서울 서초구 | 경력무관 | ~ 12/25(금) | not_checked |
 | saramin | 주식회사터라이프 | [[강남역] 영상·AI 콘텐츠 디자이너 (경력 1년 이상)](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55618067) | 서울 강남구 | 경력무관 | ~ 12/19(토) | not_checked |
 | saramin | (주)케이케이에스티 | [[KKST] AI 패션 비주얼 디자이너 채용(경력무관)](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55642267) | 서울 강남구 | 경력무관 | ~ 12/23(수) | not_checked |
 | saramin | (주)옙 | [(주)옙에서 웹디자인·AI 영상 콘텐츠 디자이너를 찾고 있어요](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55667951) | 서울 서초구 | 경력무관 | ~ 12/25(금) | not_checked |
@@ -120,6 +119,7 @@ Search candidates only; not verified recommendations.
 | saramin | (주)아티스트앤스튜디오 | [[인플루언서 마케팅] 크리에이터 파트너십 담당자 (신입)](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55687819) | 서울 마포구 | 신입 | ~ 12/21(월) | not_checked |
 | saramin | 쇼미디어 | [[쇼미디어] 공연·뮤지컬 홍보영상제작 PD 채용형 인턴 모집](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55395135) | 서울 서초구 | 신입·경력 | 채용시 | not_checked |
 | saramin | (주)아이센스에프앤비 | [[프랜차이즈 본사] 브랜드 크리에이터/인플루언서 채용](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55690424) | 서울 구로구 | 경력무관 | ~ 12/27(일) | not_checked |
+| saramin | (주)에코마케팅 | [[에코마케팅] 마케팅 영상 크리에이터 인턴/신입 채용](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55757830) | 서울 송파구 | 경력무관 | 채용시 | not_checked |
 | saramin | (주)빅픽처팀 | [[빅픽처팀]  콘텐츠(숏폼) 디자이너 채용 (신입/경력)](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55646848) | 서울 강남구 | 신입·경력 | ~ 12/23(수) | not_checked |
 | saramin | (주)마이크로젠타스 | [화장품 SNS 숏폼, 포토샵 일러스트 디자이너 채용](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55754317) | 서울 동대문구 | 경력무관 | ~ 01/03(일) | not_checked |
 | saramin | (주)아이엠씨코퍼레이션 | [브랜드, 콘텐츠 마케팅 담당자 채용 (디자인+숏폼편집 필수, AI)](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55752816) | 서울 영등포구 | 경력무관 | ~ 01/03(일) | not_checked |
@@ -157,5 +157,5 @@ Search candidates only; not verified recommendations.
 | jobkorea | ㈜해커스어학원 | [[해커스 교육그룹] SNS/영상 디자이너](https://www.jobkorea.co.kr/Recruit/GI_Read/50355188) | 서울 서초구 | 신입 |  | not_checked |
 | jobkorea | ㈜딥스튜디오 | [[엔터사] 영상/이미지 콘텐츠 디자이너 (인턴/신입)](https://www.jobkorea.co.kr/Recruit/GI_Read/50482303) | 서울 강남구 | 신입 |  | not_checked |
 | jobkorea | 커머스 프렌즈 | [[커머스프렌즈] 함께할 프리랜서 디자이너를 모집합니다/ 풀재택근무](https://www.jobkorea.co.kr/Recruit/GI_Read/50429351) | 서울 서초구 | 경력무관 |  | not_checked |
-| jobkorea | 제로피부과의원 | [[강남역] 제로피부과 이미지·영상 콘텐츠 디자이너 채용](https://www.jobkorea.co.kr/Recruit/GI_Read/50485313) | 서울 서초구 |  |  | not_checked |
 | jobkorea | 엘레베이션 | [[경력직] 일본 마케팅 콘텐츠 디자이너 채용](https://www.jobkorea.co.kr/Recruit/GI_Read/50410626) | 서울 강서구 |  |  | not_checked |
+| jobkorea | 제로피부과의원 | [[강남역] 제로피부과 이미지·영상 콘텐츠 디자이너 채용](https://www.jobkorea.co.kr/Recruit/GI_Read/50485313) | 서울 서초구 |  |  | not_checked |

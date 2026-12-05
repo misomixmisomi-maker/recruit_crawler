@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T09:05:08.507294+09:00",
+  "generated_at": "2026-12-05T13:16:19.547035+09:00",
   "status": "collected",
   "sources": [
     {
       "source": "saramin",
-      "collected": 433,
+      "collected": 436,
       "requests_ok": 12,
       "status": "ok",
       "errors": []
@@ -19,9 +19,9 @@
     }
   ],
   "counts": {
-    "collected": 548,
+    "collected": 551,
     "candidates": 150,
-    "excluded": 398,
+    "excluded": 401,
     "verified_recommendations": 0
   },
   "verification_note": "검색후보 및 상세 근거. 필수조건·업무 유사성은 브리핑에서 검증. 경로 미조회."
