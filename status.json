@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T08:57:31.452616+09:00",
+  "generated_at": "2026-12-06T12:54:55.392797+09:00",
   "status": "collected",
   "sources": [
     {
       "source": "saramin",
-      "collected": 431,
+      "collected": 432,
       "requests_ok": 12,
       "status": "ok",
       "errors": []
@@ -19,8 +19,8 @@
     }
   ],
   "counts": {
-    "collected": 547,
-    "candidates": 147,
+    "collected": 548,
+    "candidates": 148,
     "excluded": 400,
     "verified_recommendations": 0
   },

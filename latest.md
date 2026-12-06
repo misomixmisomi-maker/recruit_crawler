@@ -1,10 +1,10 @@
 # Latest collection
 
-Checked: 2026-12-06T08:57:31.452616+09:00
+Checked: 2026-12-06T12:54:55.392797+09:00
 
 Search candidates only; not verified recommendations.
 
-- saramin: ok, 431 collected
+- saramin: ok, 432 collected
 - jobkorea: ok, 116 collected
 
 | Platform | Company | Job | Region | Career | Deadline | Detail |
@@ -25,6 +25,7 @@ Search candidates only; not verified recommendations.
 | saramin | (주)더웍스컴퍼니 | [캐릭터 브랜딩·  SNS콘텐츠 디자이너모집](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55263941) | 서울 영등포구 | 경력무관 | ~ 12/12(토) | not_checked |
 | saramin | (주)읏차차 | [[웹디자이너 채용] 병원마케팅 웹디자인 콘텐츠/웹디자이너](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55569297) | 서울 송파구 | 경력무관 | ~ 12/13(일) | not_checked |
 | saramin | 언베일웍스 | [[언베일웍스]콘텐츠 디자이너모집](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55747317) | 서울 강남구 | 신입·경력 | ~ 01/02(토) | not_checked |
+| saramin | 와이케이마스 | [MASCOMPANY 제품·콘텐츠 디자이너채용](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55763870) | 서울 마포구 | 경력무관 | ~ 01/04(월) | not_checked |
 | saramin | (주)디에코컴퍼니 | [특허 원료로 만드는 K-뷰티 브랜드,콘텐츠 디자이너모집](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55739516) | 서울 강남구 | 경력무관 | 상시채용 | not_checked |
 | saramin | (주)모먼트디자인 | [[메이드모먼/더나인몰]콘텐츠 디자이너정규직 모집](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55677191) | 서울 성동구 | 신입·경력 | ~ 12/20(일) | not_checked |
 | saramin | 밴스드 | [[3개월 전환형 인턴] 광고콘텐츠 디자이너(휴학생/졸업예정자)](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55704199) | 서울 송파구 | 경력무관 | ~ 12/15(화) | not_checked |
