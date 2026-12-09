@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T08:59:48.706969+09:00",
+  "generated_at": "2026-12-09T16:39:23.149609+09:00",
   "status": "partial",
   "sources": [
     {
       "source": "saramin",
-      "collected": 434,
+      "collected": 432,
       "requests_ok": 12,
       "status": "ok",
       "errors": []
@@ -18,16 +18,16 @@
       "errors": [
         {
           "keyword": "콘텐츠 디자이너",
-          "error": "HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%EC%BD%98%ED%85%90%EC%B8%A0+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&Page_No=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.jobkorea.co.kr', port=443) at 0x7f7cebc8f770>, 'Connection to www.jobkorea.co.kr timed out. (connect timeout=8)'))",
-          "checked_at": "2026-12-09T08:59:35.499417+09:00"
+          "error": "HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%EC%BD%98%ED%85%90%EC%B8%A0+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&Page_No=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.jobkorea.co.kr', port=443) at 0x7f66768e6480>, 'Connection to www.jobkorea.co.kr timed out. (connect timeout=8)'))",
+          "checked_at": "2026-12-09T16:39:09.644207+09:00"
         }
       ]
     }
   ],
   "counts": {
-    "collected": 434,
-    "candidates": 113,
-    "excluded": 321,
+    "collected": 432,
+    "candidates": 117,
+    "excluded": 315,
     "verified_recommendations": 0
   },
   "verification_note": "검색후보 및 상세 근거. 필수조건·업무 유사성은 브리핑에서 검증. 경로 미조회."
