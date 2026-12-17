@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T09:50:43.776129+09:00",
-  "status": "collected",
+  "generated_at": "2026-12-17T12:13:08.315392+09:00",
+  "status": "partial",
   "sources": [
     {
       "source": "saramin",
@@ -12,17 +12,22 @@
     },
     {
       "source": "jobkorea",
-      "collected": 117,
-      "requests_ok": 6,
-      "status": "ok",
-      "errors": [],
-      "detail_error": "상세 본문 부족 또는 화면 로딩 미완료"
+      "collected": 0,
+      "requests_ok": 0,
+      "status": "error",
+      "errors": [
+        {
+          "keyword": "콘텐츠 디자이너",
+          "error": "HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%EC%BD%98%ED%85%90%EC%B8%A0+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&Page_No=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.jobkorea.co.kr', port=443) at 0x7fc9db59a660>, 'Connection to www.jobkorea.co.kr timed out. (connect timeout=8)'))",
+          "checked_at": "2026-12-17T12:12:54.229260+09:00"
+        }
+      ]
     }
   ],
   "counts": {
-    "collected": 549,
-    "candidates": 144,
-    "excluded": 405,
+    "collected": 432,
+    "candidates": 108,
+    "excluded": 324,
     "verified_recommendations": 0
   },
   "verification_note": "검색후보 및 상세 근거. 필수조건·업무 유사성은 브리핑에서 검증. 경로 미조회."
