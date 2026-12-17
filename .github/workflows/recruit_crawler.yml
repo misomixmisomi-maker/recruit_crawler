@@ -87,6 +87,14 @@ jobs:
             await core.summary.write();
       - name: Report partial or blocked collection
         if: steps.collect.outcome == 'failure'
-        run: |
-          echo 'At least one source failed. See published status.json; this does not mean zero matching jobs.'
-          exit 1
+        uses: actions/github-script@v8
+        with:
+          script: |
+            const fs = require('fs');
+            const result = JSON.parse(fs.readFileSync('daily-results/status.json', 'utf8'));
+            const sources = Array.isArray(result.sources) ? result.sources : [];
+            if (result.status === 'partial' && sources.some(source => source.requests_ok > 0)) {
+              core.warning('Partial collection: some requests failed. See published status.json for source details.');
+            } else {
+              core.setFailed('Collection failed without a usable partial result. See collection logs and status.json.');
+            }
