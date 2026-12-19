@@ -1,16 +1,17 @@
 # Latest collection
 
-Checked: 2026-12-19T08:56:51.200964+09:00
+Checked: 2026-12-19T11:02:14.292589+09:00
 
 Search candidates only; not verified recommendations.
 
-- saramin: ok, 433 collected
+- saramin: ok, 432 collected
 - jobkorea: error, 0 collected
-  - HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%EC%BD%98%ED%85%90%EC%B8%A0+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&Page_No=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.jobkorea.co.kr', port=443) at 0x7f4498ccfb60>, 'Connection to www.jobkorea.co.kr timed out. (connect timeout=8)'))
+  - HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%EC%BD%98%ED%85%90%EC%B8%A0+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&Page_No=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.jobkorea.co.kr', port=443) at 0x7f7ec4981d90>, 'Connection to www.jobkorea.co.kr timed out. (connect timeout=8)'))
 
 | Platform | Company | Job | Region | Career | Deadline | Detail |
 |---|---|---|---|---|---|---|
 | saramin | (주)퀴버메딕 | [2026년 채용공고 (해외영업, 디자인, 세무회계, 글로벌 SNS AI 영상콘텐츠 디자이너, 글로벌 스킨케어 상품 기획 BM)](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55677753) | 서울 영등포구 | 신입·경력 | ~ 12/26(토) | text_available |
+| saramin | (주)아루 | [콘텐츠 디자이너신입 채용](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55809784) | 서울 강남구 | 신입 | ~ 01/09(토) | text_available |
 | saramin | (주)콤마스컴퍼니 | [그리핏(GRIPIT) 브랜드콘텐츠 디자이너](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55679610) | 서울 마포구 | 경력무관 | ~ 12/26(토) | text_available |
 | saramin | (주)닥터씽크 | [웹,콘텐츠 디자이너채용/ 자율출퇴근·격주금요일 4.5일](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55522818) | 서울 마포구 | 경력무관 | ~ 01/08(금) | text_available |
 | saramin | 코오롱인더스트리(주) FnC부문 | [코오롱인더스트리(주) FnC부문콘텐츠 디자이너를 찾고 있어요](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55746091) | 서울 강남구 | 신입·경력 | 채용시 | text_available |
@@ -18,10 +19,10 @@ Search candidates only; not verified recommendations.
 | saramin | (주)중앙아이씨에스 | [2026 이러닝콘텐츠 디자이너(신입/경력) 채용](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55769416) | 서울 마포구 | 신입·경력 | ~ 02/05(금) | text_available |
 | saramin | (주)하이브로 | [[하이브로]콘텐츠 디자이너채용](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55776606) | 서울 강남구 | 경력무관 | 채용시 | text_available |
 | saramin | (주)비케이네스트 | [펫코본콘텐츠 디자이너영입](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55853026) | 서울 강동구 | 신입·경력 | ~ 01/15(금) | text_available |
-| saramin | (주)아루 | [콘텐츠 디자이너신입 채용](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55809784) | 서울 강남구 | 신입 | ~ 01/09(토) | text_available |
 | saramin | (주)북큐브네트웍스 | [디자인팀콘텐츠 디자이너(운영파트(메인)+표지파트) 채용 공고](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55830408) | 서울 구로구 | 신입·경력 | 내일마감 | text_available |
 | saramin | (주)프랭크스토어 | [[콘텐츠 플랫폼/프랭크스토어] 브랜드콘텐츠 디자이너채용](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55798027) | 서울 강남구 | 신입·경력 | 채용시 | text_available |
 | saramin | (주)코스멘토코리아 | [[코스멘토코리아]콘텐츠 디자이너(주니어/신입)](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55806491) | 서울 강남구 | 신입·경력 | ~ 01/09(토) | text_available |
+| saramin | (주)인플롭 | [[사업확장 추가채용] 신입 sns콘텐츠 디자이너채용](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55813982) | 서울 강남구 | 경력무관 | ~ 01/10(일) | not_checked |
 | saramin | (주)웨딩북 | [콘텐츠 디자이너채용](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55867895) | 서울 강남구 | 경력무관 | ~ 01/16(토) | not_checked |
 | saramin | (주)트리피카 | [[트리피카] 호텔/여행콘텐츠 디자이너채용](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55857961) | 서울 강서구 | 신입·경력 | ~ 01/15(금) | not_checked |
 | saramin | 홈스리치 | [미디어커머스콘텐츠 디자이너채용](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55794070) | 서울 강서구 | 신입·경력 | ~ 01/07(목) | not_checked |
