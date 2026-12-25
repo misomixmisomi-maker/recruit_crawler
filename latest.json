@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T12:12:25.914199+09:00",
+  "generated_at": "2026-12-25T12:02:09.933685+09:00",
   "status": "partial",
   "sources": [
     {
@@ -11,14 +11,14 @@
       "errors": [
         {
           "keyword": "콘텐츠 디자이너",
-          "error": "HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded with url: /zf_user/search/get-recruit-list?searchType=search&recruitPage=1&recruitSort=relation&recruitPageCount=40&searchword=%EC%BD%98%ED%85%90%EC%B8%A0+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&search_optional_item=y&search_done=y&panel_count=y&preview=y&mainSearch=n (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.saramin.co.kr', port=443) at 0x7ff0f3483740>, 'Connection to www.saramin.co.kr timed out. (connect timeout=8)'))",
-          "checked_at": "2026-12-24T12:12:09.037553+09:00"
+          "error": "HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded with url: /zf_user/search/get-recruit-list?searchType=search&recruitPage=1&recruitSort=relation&recruitPageCount=40&searchword=%EC%BD%98%ED%85%90%EC%B8%A0+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&search_optional_item=y&search_done=y&panel_count=y&preview=y&mainSearch=n (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.saramin.co.kr', port=443) at 0x7f67af75e780>, 'Connection to www.saramin.co.kr timed out. (connect timeout=8)'))",
+          "checked_at": "2026-12-25T12:01:51.019365+09:00"
         }
       ]
     },
     {
       "source": "jobkorea",
-      "collected": 116,
+      "collected": 117,
       "requests_ok": 6,
       "status": "ok",
       "errors": [],
@@ -26,9 +26,9 @@
     }
   ],
   "counts": {
-    "collected": 116,
+    "collected": 117,
     "candidates": 37,
-    "excluded": 79,
+    "excluded": 80,
     "verified_recommendations": 0
   },
   "verification_note": "검색후보 및 상세 근거. 필수조건·업무 유사성은 브리핑에서 검증. 경로 미조회.",
@@ -45,8 +45,8 @@
       "keywords": [
         "콘텐츠 디자이너"
       ],
-      "listing_checked_at": "2026-12-24T12:12:10.318863+09:00",
-      "detail_checked_at": "2026-12-24T12:12:17.002873+09:00",
+      "listing_checked_at": "2026-12-25T12:01:52.138810+09:00",
+      "detail_checked_at": "2026-12-25T12:01:58.951198+09:00",
       "detail_status": "structured_available",
       "detail_text": "㈜차앤리에서 정규직 신입·경력 채용을 진행합니다. 근무지는 서울 송파구 오금로23길 9-32 (방이동)이며, 자세한 조건은 공고를 통해 확인할 수 있습니다.",
       "jobposting": {
@@ -104,8 +104,8 @@
       "keywords": [
         "콘텐츠 디자이너"
       ],
-      "listing_checked_at": "2026-12-24T12:12:10.319464+09:00",
-      "detail_checked_at": "2026-12-24T12:12:17.353709+09:00",
+      "listing_checked_at": "2026-12-25T12:01:52.140110+09:00",
+      "detail_checked_at": "2026-12-25T12:02:00.252847+09:00",
       "detail_status": "structured_available",
       "detail_text": "㈜앱솔브랩에서 아르바이트 경력무관 채용을 진행합니다. 근무지는 서울 강남구 삼성로85길 26 (대치동, V&S)이며, 자세한 조건은 공고를 통해 확인할 수 있습니다.",
       "jobposting": {
@@ -163,8 +163,8 @@
       "keywords": [
         "콘텐츠 디자이너"
       ],
-      "listing_checked_at": "2026-12-24T12:12:10.320632+09:00",
-      "detail_checked_at": "2026-12-24T12:12:19.076185+09:00",
+      "listing_checked_at": "2026-12-25T12:01:52.141338+09:00",
+      "detail_checked_at": "2026-12-25T12:02:00.767372+09:00",
       "detail_status": "structured_available",
       "detail_text": "주식회사 코스멘토코리아에서 정규직 신입·경력 채용을 진행합니다. 근무지는 서울 강남구 선릉로 704 (청담동, 청담빌딩)이며, 자세한 조건은 공고를 통해 확인할 수 있습니다.",
       "jobposting": {
@@ -212,8 +212,8 @@
       "keywords": [
         "콘텐츠 디자이너"
       ],
-      "listing_checked_at": "2026-12-24T12:12:10.322880+09:00",
-      "detail_checked_at": "2026-12-24T12:12:20.207325+09:00",
+      "listing_checked_at": "2026-12-25T12:01:52.144896+09:00",
+      "detail_checked_at": "2026-12-25T12:02:02.426574+09:00",
       "detail_status": "structured_available",
       "detail_text": "㈜프랭크스토어에서 정규직 신입·경력 채용을 진행합니다. 근무지는 서울 강남구 봉은사로 213 (논현동, 센트럴타워)이며, 자세한 조건은 공고를 통해 확인할 수 있습니다.",
       "jobposting": {
@@ -261,8 +261,8 @@
       "keywords": [
         "콘텐츠 디자이너"
       ],
-      "listing_checked_at": "2026-12-24T12:12:10.323183+09:00",
-      "detail_checked_at": "2026-12-24T12:12:21.552249+09:00",
+      "listing_checked_at": "2026-12-25T12:01:52.145317+09:00",
+      "detail_checked_at": "2026-12-25T12:02:02.973825+09:00",
       "detail_status": "structured_available",
       "detail_text": "중앙아이씨에스에서 정규직 신입·경력 채용을 진행합니다. 근무지는 서울 마포구 상암산로 34 (상암동)이며, 자세한 조건은 공고를 통해 확인할 수 있습니다.",
       "jobposting": {
@@ -320,8 +320,8 @@
       "keywords": [
         "브랜드 디자이너"
       ],
-      "listing_checked_at": "2026-12-24T12:12:10.835212+09:00",
-      "detail_checked_at": "2026-12-24T12:12:22.761192+09:00",
+      "listing_checked_at": "2026-12-25T12:01:52.457098+09:00",
+      "detail_checked_at": "2026-12-25T12:02:04.686695+09:00",
       "detail_status": "structured_available",
       "detail_text": "㈜토탈임팩트에서 계약직 신입 채용을 진행합니다. 근무지는 서울 성동구 왕십리로 58 (성수동1가, FORHU)이며, 자세한 조건은 공고를 통해 확인할 수 있습니다.",
       "jobposting": {
@@ -369,8 +369,8 @@
       "keywords": [
         "브랜드 디자이너"
       ],
-      "listing_checked_at": "2026-12-24T12:12:10.835509+09:00",
-      "detail_checked_at": "2026-12-24T12:12:23.702137+09:00",
+      "listing_checked_at": "2026-12-25T12:01:52.457522+09:00",
+      "detail_checked_at": "2026-12-25T12:02:06.083705+09:00",
       "detail_status": "structured_available",
       "detail_text": "주식회사 월더에서 정규직 경력 채용을 진행합니다. 근무지는 서울 강남구 학동로29길 5 (논현동)이며, 자세한 조건은 공고를 통해 확인할 수 있습니다.",
       "jobposting": {
@@ -408,6 +408,55 @@
     },
     {
       "source": "jobkorea",
+      "id": "50590856",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50590856",
+      "title": "[와일리] 브랜드 디자이너 채용",
+      "company": "㈜와일리",
+      "location": "서울 강남구",
+      "career": "신입",
+      "deadline": "2027-01-23T23:59",
+      "keywords": [
+        "브랜드 디자이너"
+      ],
+      "listing_checked_at": "2026-12-25T12:01:52.459075+09:00",
+      "detail_checked_at": "2026-12-25T12:02:07.514582+09:00",
+      "detail_status": "structured_available",
+      "detail_text": "㈜와일리에서 정규직 신입·경력 채용을 진행합니다. 근무지는 서울 강남구 학동로 336 (논현동, 메이트리빌딩(matreeB/D))이며, 자세한 조건은 공고를 통해 확인할 수 있습니다.",
+      "jobposting": {
+        "@context": "https://schema.org",
+        "@type": "JobPosting",
+        "title": "[와일리] 브랜드 디자이너 채용",
+        "description": "㈜와일리에서 정규직 신입·경력 채용을 진행합니다. 근무지는 서울 강남구 학동로 336 (논현동, 메이트리빌딩(matreeB/D))이며, 자세한 조건은 공고를 통해 확인할 수 있습니다.",
+        "datePosted": "2026-12-23",
+        "validThrough": "2027-01-23T23:59",
+        "employmentType": "FULL_TIME",
+        "experienceRequirements": "신입·경력",
+        "educationRequirements": "초대졸 이상",
+        "directApply": true,
+        "hiringOrganization": {
+          "@type": "Organization",
+          "name": "㈜와일리"
+        },
+        "jobLocation": {
+          "@type": "Place",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "서울 강남구 학동로 336 (논현동, 메이트리빌딩(matreeB/D)) 4,5층"
+          }
+        },
+        "identifier": {
+          "@type": "PropertyValue",
+          "name": "JobKorea",
+          "value": "50590856"
+        },
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50590856"
+      },
+      "listing_excerpt": "신입 지원 가능 스크랩 [와일리] 브랜드 디자이너 채용 ㈜와일리 서울 강남구 광고·홍보·전시, 마케팅기획, AE(광고기획자), 브랜드마케터 즉시 지원 신입·경력1년↑",
+      "category": "conditional",
+      "reason": "상세 접수상태·신입 조건·실제 근무지·업무 유사성 검증 필요"
+    },
+    {
+      "source": "jobkorea",
       "id": "50512955",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50512955",
       "title": "[레노바] 시니어 브랜드 디자이너를 찾습니다.",
@@ -418,8 +467,8 @@
       "keywords": [
         "브랜드 디자이너"
       ],
-      "listing_checked_at": "2026-12-24T12:12:10.837177+09:00",
-      "detail_checked_at": "2026-12-24T12:12:24.715548+09:00",
+      "listing_checked_at": "2026-12-25T12:01:52.459840+09:00",
+      "detail_checked_at": "2026-12-25T12:02:08.804361+09:00",
       "detail_status": "structured_available",
       "detail_text": "유원인터내셔널에서 정규직 신입·경력 채용을 진행합니다. 근무지는 서울 마포구 연남로3길 13 (연남동)이며, 자세한 조건은 공고를 통해 확인할 수 있습니다.",
       "jobposting": {
@@ -467,8 +516,8 @@
       "keywords": [
         "브랜드 디자이너"
       ],
-      "listing_checked_at": "2026-12-24T12:12:10.837475+09:00",
-      "detail_checked_at": "2026-12-24T12:12:25.913991+09:00",
+      "listing_checked_at": "2026-12-25T12:01:52.460245+09:00",
+      "detail_checked_at": "2026-12-25T12:02:09.933478+09:00",
       "detail_status": "error",
       "detail_text": "",
       "jobposting": null,
@@ -476,6 +525,27 @@
       "category": "conditional",
       "reason": "상세 접수상태·신입 조건·실제 근무지·업무 유사성 검증 필요",
       "detail_error": "상세 본문 부족 또는 화면 로딩 미완료"
+    },
+    {
+      "source": "jobkorea",
+      "id": "50583519",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50583519",
+      "title": "[식스에이엠] BX/브랜드 디자이너 채용",
+      "company": "㈜식스에이엠",
+      "location": "서울 강서구",
+      "career": "경력무관",
+      "deadline": "",
+      "keywords": [
+        "브랜드 디자이너"
+      ],
+      "listing_checked_at": "2026-12-25T12:01:52.460997+09:00",
+      "detail_checked_at": null,
+      "detail_status": "not_checked",
+      "detail_text": "",
+      "jobposting": null,
+      "listing_excerpt": "스크랩 [식스에이엠] BX/브랜드 디자이너 채용 ㈜식스에이엠 서울 강서구 생활화학·화장품, 제품디자이너, 시각디자이너, 웹디자이너 즉시 지원 경력무관",
+      "category": "conditional",
+      "reason": "상세 접수상태·신입 조건·실제 근무지·업무 유사성 검증 필요"
     },
     {
       "source": "jobkorea",
@@ -489,7 +559,7 @@
       "keywords": [
         "브랜드 디자이너"
       ],
-      "listing_checked_at": "2026-12-24T12:12:10.839890+09:00",
+      "listing_checked_at": "2026-12-25T12:01:52.462901+09:00",
       "detail_checked_at": null,
       "detail_status": "not_checked",
       "detail_text": "",
@@ -510,33 +580,12 @@
       "keywords": [
         "브랜드 디자이너"
       ],
-      "listing_checked_at": "2026-12-24T12:12:10.841001+09:00",
+      "listing_checked_at": "2026-12-25T12:01:52.464372+09:00",
       "detail_checked_at": null,
       "detail_status": "not_checked",
       "detail_text": "",
       "jobposting": null,
       "listing_excerpt": "스크랩 브랜드 디자이너 구인 ㈜펫프레시 서울 강남구 식품가공, 웹디자이너 연봉 2,600~5,000만원 즉시 지원 경력무관",
-      "category": "conditional",
-      "reason": "상세 접수상태·신입 조건·실제 근무지·업무 유사성 검증 필요"
-    },
-    {
-      "source": "jobkorea",
-      "id": "50574507",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50574507",
-      "title": "[방수명가] 브랜드 디자이너 채용 (신입/경력)",
-      "company": "㈜방수명가",
-      "location": "서울 서초구",
-      "career": "신입",
-      "deadline": "",
-      "keywords": [
-        "브랜드 디자이너"
-      ],
-      "listing_checked_at": "2026-12-24T12:12:10.841261+09:00",
-      "detail_checked_at": null,
-      "detail_status": "not_checked",
-      "detail_text": "",
-      "jobposting": null,
-      "listing_excerpt": "신입 지원 가능 스크랩 [방수명가] 브랜드 디자이너 채용 (신입/경력) ㈜방수명가 서울 서초구 건설·시공·토목·조경, 시각디자이너, UI·UX디자이너 즉시 지원 신입·경력 • 휴가제도",
       "category": "conditional",
       "reason": "상세 접수상태·신입 조건·실제 근무지·업무 유사성 검증 필요"
     },
@@ -552,7 +601,7 @@
       "keywords": [
         "커머스 디자이너"
       ],
-      "listing_checked_at": "2026-12-24T12:12:11.765451+09:00",
+      "listing_checked_at": "2026-12-25T12:01:53.563924+09:00",
       "detail_checked_at": null,
       "detail_status": "not_checked",
       "detail_text": "",
@@ -573,12 +622,12 @@
       "keywords": [
         "커머스 디자이너"
       ],
-      "listing_checked_at": "2026-12-24T12:12:11.765739+09:00",
+      "listing_checked_at": "2026-12-25T12:01:53.564329+09:00",
       "detail_checked_at": null,
       "detail_status": "not_checked",
       "detail_text": "",
       "jobposting": null,
-      "listing_excerpt": "인턴 채용 진행중 스크랩 [SKIN1004] 커머스 디자이너 (체험형 인턴) ㈜크레이버코퍼레이션 서울 강남구 생활화학·화장품, 그래픽디자이너, 시각디자이너 홈페이지 지원 신입",
+      "listing_excerpt": "신입 지원 가능 스크랩 [SKIN1004] 커머스 디자이너 (체험형 인턴) ㈜크레이버코퍼레이션 서울 강남구 생활화학·화장품, 그래픽디자이너, 시각디자이너 홈페이지 지원 신입",
       "category": "conditional",
       "reason": "상세 접수상태·신입 조건·실제 근무지·업무 유사성 검증 필요"
     },
@@ -594,7 +643,7 @@
       "keywords": [
         "커머스 디자이너"
       ],
-      "listing_checked_at": "2026-12-24T12:12:11.766305+09:00",
+      "listing_checked_at": "2026-12-25T12:01:53.564730+09:00",
       "detail_checked_at": null,
       "detail_status": "not_checked",
       "detail_text": "",
@@ -615,7 +664,7 @@
       "keywords": [
         "커머스 디자이너"
       ],
-      "listing_checked_at": "2026-12-24T12:12:11.768180+09:00",
+      "listing_checked_at": "2026-12-25T12:01:53.568215+09:00",
       "detail_checked_at": null,
       "detail_status": "not_checked",
       "detail_text": "",
@@ -636,33 +685,12 @@
       "keywords": [
         "커머스 디자이너"
       ],
-      "listing_checked_at": "2026-12-24T12:12:11.768444+09:00",
+      "listing_checked_at": "2026-12-25T12:01:53.568602+09:00",
       "detail_checked_at": null,
       "detail_status": "not_checked",
       "detail_text": "",
       "jobposting": null,
       "listing_excerpt": "스크랩 아잇 컴퓨터그래픽 디자이너 모집합니다. 일칠오일팔오(175185) 서울 중구 쇼핑몰·오픈마켓·소셜커머스, 그래픽디자이너 즉시 지원 경력무관",
-      "category": "conditional",
-      "reason": "상세 접수상태·신입 조건·실제 근무지·업무 유사성 검증 필요"
-    },
-    {
-      "source": "jobkorea",
-      "id": "50581644",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50581644",
-      "title": "여성의류 쇼핑몰 디자인팀 보조 3시간 아르바이트 모집",
-      "company": "㈜원에프엔씨",
-      "location": "서울 동대문구",
-      "career": "경력무관",
-      "deadline": "",
-      "keywords": [
-        "커머스 디자이너"
-      ],
-      "listing_checked_at": "2026-12-24T12:12:11.768735+09:00",
-      "detail_checked_at": null,
-      "detail_status": "not_checked",
-      "detail_text": "",
-      "jobposting": null,
-      "listing_excerpt": "스크랩 여성의류 쇼핑몰 디자인팀 보조 3시간 아르바이트 모집 ㈜원에프엔씨 서울 동대문구 쇼핑몰·오픈마켓·소셜커머스, 패션디자이너 시급 ~10,320원 즉시 지원 경력무관",
       "category": "conditional",
       "reason": "상세 접수상태·신입 조건·실제 근무지·업무 유사성 검증 필요"
     },
@@ -678,12 +706,33 @@
       "keywords": [
         "커머스 디자이너"
       ],
-      "listing_checked_at": "2026-12-24T12:12:11.768985+09:00",
+      "listing_checked_at": "2026-12-25T12:01:53.568953+09:00",
       "detail_checked_at": null,
       "detail_status": "not_checked",
       "detail_text": "",
       "jobposting": null,
       "listing_excerpt": "신입 지원 가능 스크랩 [INSANE GARAGE] 패션 브랜드 막내 디자이너 모집합니다. ㈜위락 서울 성동구 쇼핑몰·오픈마켓·소셜커머스, 패션디자이너 즉시 지원 신입",
+      "category": "conditional",
+      "reason": "상세 접수상태·신입 조건·실제 근무지·업무 유사성 검증 필요"
+    },
+    {
+      "source": "jobkorea",
+      "id": "50585989",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50585989",
+      "title": "[해남별] 이커머스(쇼핑몰) 웹디자이너 모집",
+      "company": "자연담음영농조합법인",
+      "location": "서울 성북구",
+      "career": "경력무관",
+      "deadline": "",
+      "keywords": [
+        "커머스 디자이너"
+      ],
+      "listing_checked_at": "2026-12-25T12:01:53.569718+09:00",
+      "detail_checked_at": null,
+      "detail_status": "not_checked",
+      "detail_text": "",
+      "jobposting": null,
+      "listing_excerpt": "스크랩 [해남별] 이커머스(쇼핑몰) 웹디자이너 모집 자연담음영농조합법인 서울 성북구 디자인·CAD, 웹디자이너 연봉 2,800~3,000만원 즉시 지원 경력무관",
       "category": "conditional",
       "reason": "상세 접수상태·신입 조건·실제 근무지·업무 유사성 검증 필요"
     },
@@ -699,54 +748,12 @@
       "keywords": [
         "커머스 디자이너"
       ],
-      "listing_checked_at": "2026-12-24T12:12:11.769537+09:00",
+      "listing_checked_at": "2026-12-25T12:01:53.570857+09:00",
       "detail_checked_at": null,
       "detail_status": "not_checked",
       "detail_text": "",
       "jobposting": null,
       "listing_excerpt": "교육비 지원 스크랩 이커머스 웹 디자이너 채용 (경력) ㈜오디니어 서울 중구 쇼핑몰·오픈마켓·소셜커머스, 제품디자이너, 시각디자이너, 웹디자이너 즉시 지원 경력무관 • 경조사 지원 , 건강검진 지원 , 각종 교육비 지원 , 장비 지원 , 반차제도 , 자율복장 , 자유로운 연차 사용",
-      "category": "conditional",
-      "reason": "상세 접수상태·신입 조건·실제 근무지·업무 유사성 검증 필요"
-    },
-    {
-      "source": "jobkorea",
-      "id": "50582270",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50582270",
-      "title": "(주)마켓에이 이커머스팀 MD/AMD/디자이너 채용",
-      "company": "㈜마켓에이",
-      "location": "서울 성동구",
-      "career": "경력무관",
-      "deadline": "",
-      "keywords": [
-        "커머스 디자이너"
-      ],
-      "listing_checked_at": "2026-12-24T12:12:11.769828+09:00",
-      "detail_checked_at": null,
-      "detail_status": "not_checked",
-      "detail_text": "",
-      "jobposting": null,
-      "listing_excerpt": "스크랩 (주)마켓에이 이커머스팀 MD/AMD/디자이너 채용 ㈜마켓에이 서울 성동구 쇼핑몰·오픈마켓·소셜커머스, MD, 웹디자이너 즉시 지원 경력무관 • 경조사 지원 , 음료/간식 지원 , 임직원 할인 , 연차제도 , 4대보험 , 반차제도 , 야근 없음",
-      "category": "conditional",
-      "reason": "상세 접수상태·신입 조건·실제 근무지·업무 유사성 검증 필요"
-    },
-    {
-      "source": "jobkorea",
-      "id": "50487528",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50487528",
-      "title": "[브랜드] ODM 프로모션 여성복 디자인실 채용 (경력)",
-      "company": "㈜다인에이지에이",
-      "location": "서울 강동구",
-      "career": "",
-      "deadline": "",
-      "keywords": [
-        "커머스 디자이너"
-      ],
-      "listing_checked_at": "2026-12-24T12:12:11.770068+09:00",
-      "detail_checked_at": null,
-      "detail_status": "not_checked",
-      "detail_text": "",
-      "jobposting": null,
-      "listing_excerpt": "스크랩 [브랜드] ODM 프로모션 여성복 디자인실 채용 (경력) ㈜다인에이지에이 서울 강동구 쇼핑몰·오픈마켓·소셜커머스, 패션디자이너 즉시 지원 경력",
       "category": "conditional",
       "reason": "상세 접수상태·신입 조건·실제 근무지·업무 유사성 검증 필요"
     },
@@ -762,7 +769,7 @@
       "keywords": [
         "AI 디자이너"
       ],
-      "listing_checked_at": "2026-12-24T12:12:12.853751+09:00",
+      "listing_checked_at": "2026-12-25T12:01:54.676029+09:00",
       "detail_checked_at": null,
       "detail_status": "not_checked",
       "detail_text": "",
@@ -783,7 +790,7 @@
       "keywords": [
         "AI 디자이너"
       ],
-      "listing_checked_at": "2026-12-24T12:12:12.855679+09:00",
+      "listing_checked_at": "2026-12-25T12:01:54.678734+09:00",
       "detail_checked_at": null,
       "detail_status": "not_checked",
       "detail_text": "",
@@ -804,7 +811,7 @@
       "keywords": [
         "AI 크리에이터"
       ],
-      "listing_checked_at": "2026-12-24T12:12:13.948641+09:00",
+      "listing_checked_at": "2026-12-25T12:01:55.759610+09:00",
       "detail_checked_at": null,
       "detail_status": "not_checked",
       "detail_text": "",
@@ -825,7 +832,7 @@
       "keywords": [
         "AI 크리에이터"
       ],
-      "listing_checked_at": "2026-12-24T12:12:13.948944+09:00",
+      "listing_checked_at": "2026-12-25T12:01:55.760032+09:00",
       "detail_checked_at": null,
       "detail_status": "not_checked",
       "detail_text": "",
@@ -846,7 +853,7 @@
       "keywords": [
         "AI 크리에이터"
       ],
-      "listing_checked_at": "2026-12-24T12:12:13.949490+09:00",
+      "listing_checked_at": "2026-12-25T12:01:55.761237+09:00",
       "detail_checked_at": null,
       "detail_status": "not_checked",
       "detail_text": "",
@@ -867,7 +874,7 @@
       "keywords": [
         "AI 크리에이터"
       ],
-      "listing_checked_at": "2026-12-24T12:12:13.950617+09:00",
+      "listing_checked_at": "2026-12-25T12:01:55.762797+09:00",
       "detail_checked_at": null,
       "detail_status": "not_checked",
       "detail_text": "",
@@ -888,12 +895,33 @@
       "keywords": [
         "AI 크리에이터"
       ],
-      "listing_checked_at": "2026-12-24T12:12:13.951457+09:00",
+      "listing_checked_at": "2026-12-25T12:01:55.763964+09:00",
       "detail_checked_at": null,
       "detail_status": "not_checked",
       "detail_text": "",
       "jobposting": null,
       "listing_excerpt": "스크랩 AI 영상 크리에이터(촬영·편집) / SNS 마케터 신입·경력 채용 ㈜아이디어퍼스트 서울 강남구 의료(병원분류별), 퍼포먼스마케터, 홍보, 채널관리자 즉시 지원 경력무관",
+      "category": "conditional",
+      "reason": "상세 접수상태·신입 조건·실제 근무지·업무 유사성 검증 필요"
+    },
+    {
+      "source": "jobkorea",
+      "id": "50596376",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50596376",
+      "title": "주얼리&패션 브랜드 비주얼 컨텐츠 크리에이터(포토그래퍼&AI콘텐츠제작)",
+      "company": "㈜아더앤컴퍼니",
+      "location": "서울 중구",
+      "career": "경력무관",
+      "deadline": "",
+      "keywords": [
+        "AI 크리에이터"
+      ],
+      "listing_checked_at": "2026-12-25T12:01:55.764342+09:00",
+      "detail_checked_at": null,
+      "detail_status": "not_checked",
+      "detail_text": "",
+      "jobposting": null,
+      "listing_excerpt": "스크랩 주얼리&패션 브랜드 비주얼 컨텐츠 크리에이터(포토그래퍼&AI콘텐츠제작) ㈜아더앤컴퍼니 서울 중구 백화점·유통·도소매, 그래픽디자이너, 시각디자이너, 영상디자이너 즉시 지원 경력무관",
       "category": "conditional",
       "reason": "상세 접수상태·신입 조건·실제 근무지·업무 유사성 검증 필요"
     },
@@ -909,7 +937,7 @@
       "keywords": [
         "AI 크리에이터"
       ],
-      "listing_checked_at": "2026-12-24T12:12:13.952275+09:00",
+      "listing_checked_at": "2026-12-25T12:01:55.765490+09:00",
       "detail_checked_at": null,
       "detail_status": "not_checked",
       "detail_text": "",
@@ -920,22 +948,22 @@
     },
     {
       "source": "jobkorea",
-      "id": "50252912",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50252912",
-      "title": "경력 기자 / 콘텐츠크리에이터 채용",
-      "company": "에이빙뉴스",
-      "location": "서울 서초구",
-      "career": "",
+      "id": "50594144",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50594144",
+      "title": "[블루포션게임즈] AI 영상 제작 아티스트 모집 (BL)",
+      "company": "블루포션게임즈㈜",
+      "location": "서울 강남구",
+      "career": "경력무관",
       "deadline": "",
       "keywords": [
         "AI 크리에이터"
       ],
-      "listing_checked_at": "2026-12-24T12:12:13.953619+09:00",
+      "listing_checked_at": "2026-12-25T12:01:55.765860+09:00",
       "detail_checked_at": null,
       "detail_status": "not_checked",
       "detail_text": "",
       "jobposting": null,
-      "listing_excerpt": "스크랩 경력 기자 / 콘텐츠크리에이터 채용 에이빙뉴스 서울 서초구 신문·잡지·언론사, 크리에이터, 기자, AI콘텐츠크리에이터 연봉 4,000~5,000만원 즉시 지원 경력",
+      "listing_excerpt": "스크랩 [블루포션게임즈] AI 영상 제작 아티스트 모집 (BL) 블루포션게임즈㈜ 서울 강남구 게임·애니메이션, 영상편집자, 크리에이터, AI콘텐츠크리에이터 즉시 지원 경력무관",
       "category": "conditional",
       "reason": "상세 접수상태·신입 조건·실제 근무지·업무 유사성 검증 필요"
     },
@@ -951,7 +979,7 @@
       "keywords": [
         "숏폼 디자이너"
       ],
-      "listing_checked_at": "2026-12-24T12:12:15.072353+09:00",
+      "listing_checked_at": "2026-12-25T12:01:56.896539+09:00",
       "detail_checked_at": null,
       "detail_status": "not_checked",
       "detail_text": "",
@@ -972,7 +1000,7 @@
       "keywords": [
         "숏폼 디자이너"
       ],
-      "listing_checked_at": "2026-12-24T12:12:15.073852+09:00",
+      "listing_checked_at": "2026-12-25T12:01:56.898729+09:00",
       "detail_checked_at": null,
       "detail_status": "not_checked",
       "detail_text": "",
@@ -993,7 +1021,7 @@
       "keywords": [
         "숏폼 디자이너"
       ],
-      "listing_checked_at": "2026-12-24T12:12:15.074129+09:00",
+      "listing_checked_at": "2026-12-25T12:01:56.899133+09:00",
       "detail_checked_at": null,
       "detail_status": "not_checked",
       "detail_text": "",
@@ -1014,7 +1042,7 @@
       "keywords": [
         "숏폼 디자이너"
       ],
-      "listing_checked_at": "2026-12-24T12:12:15.074647+09:00",
+      "listing_checked_at": "2026-12-25T12:01:56.899909+09:00",
       "detail_checked_at": null,
       "detail_status": "not_checked",
       "detail_text": "",
@@ -1035,12 +1063,12 @@
       "keywords": [
         "숏폼 디자이너"
       ],
-      "listing_checked_at": "2026-12-24T12:12:15.074955+09:00",
+      "listing_checked_at": "2026-12-25T12:01:56.900348+09:00",
       "detail_checked_at": null,
       "detail_status": "not_checked",
       "detail_text": "",
       "jobposting": null,
-      "listing_excerpt": "재택/원격근무 가능 스크랩 [커머스프렌즈] 함께할 프리랜서 디자이너를 모집합니다/ 풀재택근무 커머스 프렌즈 서울 서초구 광고·홍보·전시, 광고디자이너, 영상디자이너 시급 ~10,320원 즉시 지원 경력무관 • 재택근무",
+      "listing_excerpt": "오늘 마감! 놓치지 마세요! 스크랩 [커머스프렌즈] 함께할 프리랜서 디자이너를 모집합니다/ 풀재택근무 커머스 프렌즈 서울 서초구 광고·홍보·전시, 광고디자이너, 영상디자이너 시급 ~10,320원 즉시 지원 경력무관 • 재택근무",
       "category": "conditional",
       "reason": "상세 접수상태·신입 조건·실제 근무지·업무 유사성 검증 필요"
     },
@@ -1056,7 +1084,7 @@
       "keywords": [
         "숏폼 디자이너"
       ],
-      "listing_checked_at": "2026-12-24T12:12:15.075466+09:00",
+      "listing_checked_at": "2026-12-25T12:01:56.901120+09:00",
       "detail_checked_at": null,
       "detail_status": "not_checked",
       "detail_text": "",
