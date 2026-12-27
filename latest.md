@@ -1,10 +1,10 @@
 # Latest collection
 
-Checked: 2026-12-27T09:03:39.262119+09:00
+Checked: 2026-12-27T11:30:41.025913+09:00
 
 Search candidates only; not verified recommendations.
 
-- saramin: ok, 431 collected
+- saramin: ok, 430 collected
 - jobkorea: ok, 116 collected
 
 | Platform | Company | Job | Region | Career | Deadline | Detail |
@@ -25,6 +25,7 @@ Search candidates only; not verified recommendations.
 | saramin | 홈스리치 | [미디어커머스콘텐츠 디자이너](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55787713) | 서울 강서구 | 경력무관 | ~ 01/07(목) | not_checked |
 | saramin | (주)이디아스포츠 | [(주)이디아스포츠에서 스포츠 구단 그래픽·SNS콘텐츠 디자이너를 찾고 있어요](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55830496) | 서울 금천구 | 신입 | ~ 01/31(일) | not_checked |
 | saramin | 스퀘어웍스(주) | [HEYPOCA콘텐츠 디자이너채용 (K-POP · 스포츠 · 글로벌 IP)](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55879669) | 서울 구로구 | 신입·경력 | ~ 01/17(일) | not_checked |
+| saramin | 비주얼코쿤 | [시각 디자이너 /  편집 디자이너 /콘텐츠 디자이너신입 & 경력](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55782239) | 서울 성북구 | 경력무관 | ~ 01/07(목) | not_checked |
 | saramin | 루터스컴퍼니 | [광고/콘텐츠 디자이너채용 (신입/경력), 신입 연봉 3,000~](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55885762) | 서울 서초구 | 경력무관 | ~ 01/18(월) | not_checked |
 | saramin | (주)프로그골프 | [(주)프로그골프에서콘텐츠 디자이너를 찾고 있어요](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55897293) | 서울 성동구 | 경력무관 | ~ 01/20(수) | not_checked |
 | saramin | 주식회사 더베어컴퍼니 | [2027 크리에이티브 영상콘텐츠 디자이너채용](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55916194) | 서울 서초구 | 신입·경력 | ~ 01/22(금) | not_checked |
@@ -43,7 +44,6 @@ Search candidates only; not verified recommendations.
 | saramin | (주)세르딕 | [[세르딕] 시각·콘텐츠 디자이너채용(PPT·브로슈어·웹디자인)](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55734511) | 서울 강남구 | 경력무관 | ~ 01/01(금) | not_checked |
 | saramin | (주)팍스베이프 | [(주)팍스베이프에서 웹디자인·AI 영상콘텐츠 디자이너를 찾고 있어요](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55920284) | 서울 서초구 | 경력무관 | ~ 01/23(토) | not_checked |
 | saramin | (주)막시무스코리아 | [(주)막시무스코리아에서 웹디자인·AI 영상콘텐츠 디자이너를 찾고 있어요](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55920189) | 서울 서초구 | 경력무관 | ~ 01/23(토) | not_checked |
-| saramin | 주식회사티유엘 | [[셋업이엑스이]콘텐츠 디자이너채용](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55690085) | 서울 동대문구 | 경력무관 | ~ 12/31(목) | not_checked |
 | saramin | (주)뷰니스 | [경영지원 매니저/브랜드 디자이너/인플루언서 영업 매니저 채용](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55787845) | 서울 동대문구 | 신입·경력 | ~ 12/31(목) | not_checked |
 | saramin | 쏘핏(주) | [하루나 HARUNA 뷰티브랜드 디자이너모집](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55557280) | 서울 강남구 | 경력무관 | ~ 01/11(월) | not_checked |
 | saramin | (주)원월드 | [BX/브랜드 디자이너(신입/경력) 채용](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55828249) | 서울 송파구 | 신입·경력 | ~ 01/12(화) | not_checked |
@@ -132,8 +132,8 @@ Search candidates only; not verified recommendations.
 | jobkorea | ㈜차앤리 | [브랜딩&광고에이전시 [콘텐츠 디자이너] 모집](https://www.jobkorea.co.kr/Recruit/GI_Read/50495784) | 서울 송파구 | 신입 | 2027-01-07T23:59 | structured_available |
 | jobkorea | ㈜앱솔브랩 | [[셀리맥스] 콘텐츠 디자이너 파트타이머 채용](https://www.jobkorea.co.kr/Recruit/GI_Read/50580720) | 서울 강남구 | 경력무관 | 2027-01-06T23:59 | structured_available |
 | jobkorea | 주식회사 코스멘토코리아 | [[코스멘토코리아] 콘텐츠 디자이너 (주니어/신입)](https://www.jobkorea.co.kr/Recruit/GI_Read/50518247) | 서울 강남구 | 신입 | 2027-01-09T23:59 | structured_available |
-| jobkorea | 중앙아이씨에스 | [이러닝 콘텐츠 디자이너 (신입&경력) 채용](https://www.jobkorea.co.kr/Recruit/GI_Read/50494757) | 서울 마포구 | 신입 | 2027-02-04T23:59 | structured_available |
 | jobkorea | ㈜프랭크스토어 | [[콘텐츠 플랫폼/프랭크스토어] 콘텐츠 디자이너 (신입 - 경력 2년 이하)](https://www.jobkorea.co.kr/Recruit/GI_Read/50513260) | 서울 강남구 | 신입 | 2027-12-08T15:00 | structured_available |
+| jobkorea | 중앙아이씨에스 | [이러닝 콘텐츠 디자이너 (신입&경력) 채용](https://www.jobkorea.co.kr/Recruit/GI_Read/50494757) | 서울 마포구 | 신입 | 2027-02-04T23:59 | structured_available |
 | jobkorea | ㈜디에코컴퍼니 | [[비히디] 콘텐츠 디자이너 채용 공고](https://www.jobkorea.co.kr/Recruit/GI_Read/50475493) | 서울 강남구 | 경력무관 | 2027-01-03T23:59 | structured_available |
 | jobkorea | ㈜토탈임팩트 | [브랜드 디자이너(BX) 채용](https://www.jobkorea.co.kr/Recruit/GI_Read/50558145) | 서울 성동구 | 신입 | 2026-12-31T23:59 | structured_available |
 | jobkorea | 주식회사 월더 | [[허레이] 브랜드 디자이너](https://www.jobkorea.co.kr/Recruit/GI_Read/50261513) | 서울 강남구 |  | 2027-10-28T15:00 | structured_available |
