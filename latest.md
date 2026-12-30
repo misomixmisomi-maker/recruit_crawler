@@ -1,22 +1,22 @@
 # Latest collection
 
-Checked: 2026-12-29T13:37:49.660788+09:00
+Checked: 2026-12-30T09:00:14.729860+09:00
 
 Search candidates only; not verified recommendations.
 
 - saramin: error, 0 collected
-  - HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded with url: /zf_user/search/get-recruit-list?searchType=search&recruitPage=1&recruitSort=relation&recruitPageCount=40&searchword=%EC%BD%98%ED%85%90%EC%B8%A0+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&search_optional_item=y&search_done=y&panel_count=y&preview=y&mainSearch=n (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.saramin.co.kr', port=443) at 0x7f745800b200>, 'Connection to www.saramin.co.kr timed out. (connect timeout=8)'))
+  - HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded with url: /zf_user/search/get-recruit-list?searchType=search&recruitPage=1&recruitSort=relation&recruitPageCount=40&searchword=%EC%BD%98%ED%85%90%EC%B8%A0+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&search_optional_item=y&search_done=y&panel_count=y&preview=y&mainSearch=n (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.saramin.co.kr', port=443) at 0x7fa26b26ccb0>, 'Connection to www.saramin.co.kr timed out. (connect timeout=8)'))
 - jobkorea: ok, 116 collected
 
 | Platform | Company | Job | Region | Career | Deadline | Detail |
 |---|---|---|---|---|---|---|
 | jobkorea | ㈜차앤리 | [브랜딩&광고에이전시 [콘텐츠 디자이너] 모집](https://www.jobkorea.co.kr/Recruit/GI_Read/50495784) | 서울 송파구 | 신입 | 2027-01-07T23:59 | structured_available |
+| jobkorea | ㈜아데코코리아 | [[신논현/영어] 글로벌IT기업 콘텐츠 디자이너 채용](https://www.jobkorea.co.kr/Recruit/GI_Read/50604004) | 서울 서초구 |  | 2027-12-27T15:00 | structured_available |
 | jobkorea | ㈜앱솔브랩 | [[셀리맥스] 콘텐츠 디자이너 파트타이머 채용](https://www.jobkorea.co.kr/Recruit/GI_Read/50580720) | 서울 강남구 | 경력무관 | 2027-01-06T23:59 | structured_available |
 | jobkorea | 주식회사 코스멘토코리아 | [[코스멘토코리아] 콘텐츠 디자이너 (주니어/신입)](https://www.jobkorea.co.kr/Recruit/GI_Read/50518247) | 서울 강남구 | 신입 | 2027-01-09T23:59 | structured_available |
 | jobkorea | ㈜프랭크스토어 | [[콘텐츠 플랫폼/프랭크스토어] 콘텐츠 디자이너 (신입 - 경력 2년 이하)](https://www.jobkorea.co.kr/Recruit/GI_Read/50513260) | 서울 강남구 | 신입 | 2027-12-08T15:00 | structured_available |
 | jobkorea | 중앙아이씨에스 | [이러닝 콘텐츠 디자이너 (신입&경력) 채용](https://www.jobkorea.co.kr/Recruit/GI_Read/50494757) | 서울 마포구 | 신입 | 2027-02-04T23:59 | structured_available |
 | jobkorea | ㈜디에코컴퍼니 | [[비히디] 콘텐츠 디자이너 채용 공고](https://www.jobkorea.co.kr/Recruit/GI_Read/50475493) | 서울 강남구 | 경력무관 | 2027-01-03T23:59 | structured_available |
-| jobkorea | ㈜티유엘 | [[셋업이엑스이] 콘텐츠 디자이너 채용](https://www.jobkorea.co.kr/Recruit/GI_Read/50444456) | 서울 동대문구 | 경력무관 | 2026-12-31T23:59 | structured_available |
 | jobkorea | ㈜토탈임팩트 | [브랜드 디자이너(BX) 채용](https://www.jobkorea.co.kr/Recruit/GI_Read/50558145) | 서울 성동구 | 신입 | 2026-12-31T23:59 | structured_available |
 | jobkorea | ㈜와일리 | [[와일리] 브랜드 디자이너 채용](https://www.jobkorea.co.kr/Recruit/GI_Read/50590856) | 서울 강남구 | 신입 | 2027-01-23T23:59 | structured_available |
 | jobkorea | 유원인터내셔널 | [[레노바] 시니어 브랜드 디자이너를 찾습니다.](https://www.jobkorea.co.kr/Recruit/GI_Read/50512955) | 서울 마포구 | 신입 | 2027-01-29T23:59 | structured_available |
@@ -37,9 +37,9 @@ Search candidates only; not verified recommendations.
 | jobkorea | ㈜브라이트비드 | [(주)비드유니버스 AI콘텐츠 제작자, AI크리에이터 채용](https://www.jobkorea.co.kr/Recruit/GI_Read/50322352) | 서울 마포구 | 경력무관 |  | not_checked |
 | jobkorea | ㈜카이버스 | [AI 영화·드라마 제작 및 시네마틱 영상 크리에이터 채용](https://www.jobkorea.co.kr/Recruit/GI_Read/50575044) | 서울 강서구 | 경력무관 |  | not_checked |
 | jobkorea | ㈜아이디어퍼스트 | [AI 영상 크리에이터(촬영·편집) / SNS 마케터 신입·경력 채용](https://www.jobkorea.co.kr/Recruit/GI_Read/50475879) | 서울 강남구 | 경력무관 |  | not_checked |
-| jobkorea | ㈜아카엔터테인먼트 | [[구독자 700만/신입O] 유튜브 먹방·애니 영상편집자 채용 (AI 활용)](https://www.jobkorea.co.kr/Recruit/GI_Read/50527667) | 서울 용산구 | 신입 |  | not_checked |
 | jobkorea | ㈜빅픽처팀 | [빅픽처팀] 콘텐츠(숏폼) 디자이너 채용 (신입/경력)](https://www.jobkorea.co.kr/Recruit/GI_Read/50603037) | 서울 강남구 | 신입 |  | not_checked |
 | jobkorea | ㈜깔깔마케팅 | [[숏폼영상편집] 퍼포먼스 광고대행사 콘텐츠 제작 파트 모집](https://www.jobkorea.co.kr/Recruit/GI_Read/50606732) | 서울 구로구 | 경력무관 |  | not_checked |
+| jobkorea | 에이원랩스튜디오 | [영상 제작 기획 PD·편집자 채용 (신입/경력, 강동구)](https://www.jobkorea.co.kr/Recruit/GI_Read/50611080) | 서울 강동구 | 경력무관 |  | not_checked |
 | jobkorea | ㈜선정인터내셔날 | [[멀티미디어 콘텐츠 제작 및 편집] KT 영상디자이너(홍보영상/숏폼/SNS)](https://www.jobkorea.co.kr/Recruit/GI_Read/50598652) | 서울 서초구 |  |  | not_checked |
 | jobkorea | 주식회사 사람과기술 | [㈜이마트 - 모션그래픽디자이너 모집(디지털 샤이니지,영상제작 우대)](https://www.jobkorea.co.kr/Recruit/GI_Read/50509243) | 서울 중구 | 신입 |  | not_checked |
 | jobkorea | ㈜딥스튜디오 | [[엔터사] 영상/이미지 콘텐츠 디자이너 (인턴/신입)](https://www.jobkorea.co.kr/Recruit/GI_Read/50482303) | 서울 강남구 | 신입 |  | not_checked |

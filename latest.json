@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T13:37:49.660788+09:00",
+  "generated_at": "2026-12-30T09:00:14.729860+09:00",
   "status": "partial",
   "sources": [
     {
@@ -11,8 +11,8 @@
       "errors": [
         {
           "keyword": "콘텐츠 디자이너",
-          "error": "HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded with url: /zf_user/search/get-recruit-list?searchType=search&recruitPage=1&recruitSort=relation&recruitPageCount=40&searchword=%EC%BD%98%ED%85%90%EC%B8%A0+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&search_optional_item=y&search_done=y&panel_count=y&preview=y&mainSearch=n (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.saramin.co.kr', port=443) at 0x7f745800b200>, 'Connection to www.saramin.co.kr timed out. (connect timeout=8)'))",
-          "checked_at": "2026-12-29T13:37:30.559340+09:00"
+          "error": "HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded with url: /zf_user/search/get-recruit-list?searchType=search&recruitPage=1&recruitSort=relation&recruitPageCount=40&searchword=%EC%BD%98%ED%85%90%EC%B8%A0+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&search_optional_item=y&search_done=y&panel_count=y&preview=y&mainSearch=n (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.saramin.co.kr', port=443) at 0x7fa26b26ccb0>, 'Connection to www.saramin.co.kr timed out. (connect timeout=8)'))",
+          "checked_at": "2026-12-30T08:59:55.422541+09:00"
         }
       ]
     },
@@ -45,8 +45,8 @@
       "keywords": [
         "콘텐츠 디자이너"
       ],
-      "listing_checked_at": "2026-12-29T13:37:31.640704+09:00",
-      "detail_checked_at": "2026-12-29T13:37:37.826444+09:00",
+      "listing_checked_at": "2026-12-30T08:59:56.818061+09:00",
+      "detail_checked_at": "2026-12-30T09:00:02.895933+09:00",
       "detail_status": "structured_available",
       "detail_text": "㈜차앤리에서 정규직 신입·경력 채용을 진행합니다. 근무지는 서울 송파구 오금로23길 9-32 (방이동)이며, 자세한 조건은 공고를 통해 확인할 수 있습니다.",
       "jobposting": {
@@ -94,6 +94,58 @@
     },
     {
       "source": "jobkorea",
+      "id": "50604004",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50604004",
+      "title": "[신논현/영어] 글로벌IT기업 콘텐츠 디자이너 채용",
+      "company": "㈜아데코코리아",
+      "location": "서울 서초구",
+      "career": "",
+      "deadline": "2027-12-27T15:00",
+      "keywords": [
+        "콘텐츠 디자이너"
+      ],
+      "listing_checked_at": "2026-12-30T08:59:56.819127+09:00",
+      "detail_checked_at": "2026-12-30T09:00:04.132970+09:00",
+      "detail_status": "structured_available",
+      "detail_text": "㈜아데코코리아 에서 계약직 경력 채용을 진행합니다. 근무지는 서울 서초구 사평대로 368 (서초동, 듀오신논현빌딩)이며, 자세한 조건은 공고를 통해 확인할 수 있습니다.",
+      "jobposting": {
+        "@context": "https://schema.org",
+        "@type": "JobPosting",
+        "title": "[신논현/영어] 글로벌IT기업 콘텐츠 디자이너 채용",
+        "description": "㈜아데코코리아 에서 계약직 경력 채용을 진행합니다. 근무지는 서울 서초구 사평대로 368 (서초동, 듀오신논현빌딩)이며, 자세한 조건은 공고를 통해 확인할 수 있습니다.",
+        "datePosted": "2026-12-28",
+        "validThrough": "2027-12-27T15:00",
+        "employmentType": [
+          "CONTRACTOR",
+          "TEMPORARY"
+        ],
+        "experienceRequirements": "경력",
+        "educationRequirements": "대졸 이상",
+        "directApply": true,
+        "hiringOrganization": {
+          "@type": "Organization",
+          "name": "㈜아데코코리아 "
+        },
+        "jobLocation": {
+          "@type": "Place",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "서울 서초구 사평대로 368 (서초동, 듀오신논현빌딩) (정확한 주소 추후 공개)"
+          }
+        },
+        "identifier": {
+          "@type": "PropertyValue",
+          "name": "JobKorea",
+          "value": "50604004"
+        },
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50604004"
+      },
+      "listing_excerpt": "스크랩 [신논현/영어] 글로벌IT기업 콘텐츠 디자이너 채용 ㈜아데코코리아 서울 서초구 외 3 IT컨설팅, 광고디자이너, 시각디자이너, 영상디자이너 즉시 지원 경력",
+      "category": "conditional",
+      "reason": "상세 접수상태·신입 조건·실제 근무지·업무 유사성 검증 필요"
+    },
+    {
+      "source": "jobkorea",
       "id": "50580720",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50580720",
       "title": "[셀리맥스] 콘텐츠 디자이너 파트타이머 채용",
@@ -104,8 +156,8 @@
       "keywords": [
         "콘텐츠 디자이너"
       ],
-      "listing_checked_at": "2026-12-29T13:37:31.641903+09:00",
-      "detail_checked_at": "2026-12-29T13:37:38.907299+09:00",
+      "listing_checked_at": "2026-12-30T08:59:56.819471+09:00",
+      "detail_checked_at": "2026-12-30T09:00:05.388795+09:00",
       "detail_status": "structured_available",
       "detail_text": "㈜앱솔브랩에서 아르바이트 경력무관 채용을 진행합니다. 근무지는 서울 강남구 삼성로85길 26 (대치동, V&S)이며, 자세한 조건은 공고를 통해 확인할 수 있습니다.",
       "jobposting": {
@@ -163,8 +215,8 @@
       "keywords": [
         "콘텐츠 디자이너"
       ],
-      "listing_checked_at": "2026-12-29T13:37:31.643051+09:00",
-      "detail_checked_at": "2026-12-29T13:37:40.026506+09:00",
+      "listing_checked_at": "2026-12-30T08:59:56.820482+09:00",
+      "detail_checked_at": "2026-12-30T09:00:06.810859+09:00",
       "detail_status": "structured_available",
       "detail_text": "주식회사 코스멘토코리아에서 정규직 신입·경력 채용을 진행합니다. 근무지는 서울 강남구 선릉로 704 (청담동, 청담빌딩)이며, 자세한 조건은 공고를 통해 확인할 수 있습니다.",
       "jobposting": {
@@ -212,8 +264,8 @@
       "keywords": [
         "콘텐츠 디자이너"
       ],
-      "listing_checked_at": "2026-12-29T13:37:31.646390+09:00",
-      "detail_checked_at": "2026-12-29T13:37:41.292230+09:00",
+      "listing_checked_at": "2026-12-30T08:59:56.823425+09:00",
+      "detail_checked_at": "2026-12-30T09:00:07.700772+09:00",
       "detail_status": "structured_available",
       "detail_text": "㈜프랭크스토어에서 정규직 신입·경력 채용을 진행합니다. 근무지는 서울 강남구 봉은사로 213 (논현동, 센트럴타워)이며, 자세한 조건은 공고를 통해 확인할 수 있습니다.",
       "jobposting": {
@@ -261,8 +313,8 @@
       "keywords": [
         "콘텐츠 디자이너"
       ],
-      "listing_checked_at": "2026-12-29T13:37:31.646792+09:00",
-      "detail_checked_at": "2026-12-29T13:37:42.967326+09:00",
+      "listing_checked_at": "2026-12-30T08:59:56.823791+09:00",
+      "detail_checked_at": "2026-12-30T09:00:09.326270+09:00",
       "detail_status": "structured_available",
       "detail_text": "중앙아이씨에스에서 정규직 신입·경력 채용을 진행합니다. 근무지는 서울 마포구 상암산로 34 (상암동)이며, 자세한 조건은 공고를 통해 확인할 수 있습니다.",
       "jobposting": {
@@ -320,8 +372,8 @@
       "keywords": [
         "콘텐츠 디자이너"
       ],
-      "listing_checked_at": "2026-12-29T13:37:31.647157+09:00",
-      "detail_checked_at": "2026-12-29T13:37:43.610326+09:00",
+      "listing_checked_at": "2026-12-30T08:59:56.824113+09:00",
+      "detail_checked_at": "2026-12-30T09:00:10.738007+09:00",
       "detail_status": "structured_available",
       "detail_text": "㈜디에코컴퍼니에서 정규직 경력무관 채용을 진행합니다. 근무지는 서울 강남구 언주로170길 11  (신사동)이며, 자세한 조건은 공고를 통해 확인할 수 있습니다.",
       "jobposting": {
@@ -359,55 +411,6 @@
     },
     {
       "source": "jobkorea",
-      "id": "50444456",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50444456",
-      "title": "[셋업이엑스이] 콘텐츠 디자이너 채용",
-      "company": "㈜티유엘",
-      "location": "서울 동대문구",
-      "career": "경력무관",
-      "deadline": "2026-12-31T23:59",
-      "keywords": [
-        "콘텐츠 디자이너"
-      ],
-      "listing_checked_at": "2026-12-29T13:37:31.647495+09:00",
-      "detail_checked_at": "2026-12-29T13:37:45.334231+09:00",
-      "detail_status": "structured_available",
-      "detail_text": "㈜티유엘에서 정규직 경력무관 채용을 진행합니다. 근무지는 서울 동대문구 답십리로64길 103 (장안동)이며, 자세한 조건은 공고를 통해 확인할 수 있습니다.",
-      "jobposting": {
-        "@context": "https://schema.org",
-        "@type": "JobPosting",
-        "title": "[셋업이엑스이] 콘텐츠 디자이너 채용",
-        "description": "㈜티유엘에서 정규직 경력무관 채용을 진행합니다. 근무지는 서울 동대문구 답십리로64길 103 (장안동)이며, 자세한 조건은 공고를 통해 확인할 수 있습니다.",
-        "datePosted": "2026-11-27",
-        "validThrough": "2026-12-31T23:59",
-        "employmentType": "FULL_TIME",
-        "experienceRequirements": "경력무관",
-        "educationRequirements": "학력무관",
-        "directApply": true,
-        "hiringOrganization": {
-          "@type": "Organization",
-          "name": "㈜티유엘"
-        },
-        "jobLocation": {
-          "@type": "Place",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "서울 동대문구 답십리로64길 103 (장안동) 5층 티유엘"
-          }
-        },
-        "identifier": {
-          "@type": "PropertyValue",
-          "name": "JobKorea",
-          "value": "50444456"
-        },
-        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50444456"
-      },
-      "listing_excerpt": "스크랩 [셋업이엑스이] 콘텐츠 디자이너 채용 ㈜티유엘 서울 동대문구 섬유·의류·패션, 콘텐츠에디터 즉시 지원 경력무관",
-      "category": "conditional",
-      "reason": "상세 접수상태·신입 조건·실제 근무지·업무 유사성 검증 필요"
-    },
-    {
-      "source": "jobkorea",
       "id": "50558145",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50558145",
       "title": "브랜드 디자이너(BX) 채용",
@@ -418,8 +421,8 @@
       "keywords": [
         "브랜드 디자이너"
       ],
-      "listing_checked_at": "2026-12-29T13:37:32.138327+09:00",
-      "detail_checked_at": "2026-12-29T13:37:46.001691+09:00",
+      "listing_checked_at": "2026-12-30T08:59:57.437302+09:00",
+      "detail_checked_at": "2026-12-30T09:00:11.558947+09:00",
       "detail_status": "structured_available",
       "detail_text": "㈜토탈임팩트에서 계약직 신입 채용을 진행합니다. 근무지는 서울 성동구 왕십리로 58 (성수동1가, FORHU)이며, 자세한 조건은 공고를 통해 확인할 수 있습니다.",
       "jobposting": {
@@ -467,8 +470,8 @@
       "keywords": [
         "브랜드 디자이너"
       ],
-      "listing_checked_at": "2026-12-29T13:37:32.139887+09:00",
-      "detail_checked_at": "2026-12-29T13:37:47.502504+09:00",
+      "listing_checked_at": "2026-12-30T08:59:57.438623+09:00",
+      "detail_checked_at": "2026-12-30T09:00:12.602370+09:00",
       "detail_status": "structured_available",
       "detail_text": "㈜와일리에서 정규직 신입·경력 채용을 진행합니다. 근무지는 서울 강남구 학동로 336 (논현동, 메이트리빌딩(matreeB/D))이며, 자세한 조건은 공고를 통해 확인할 수 있습니다.",
       "jobposting": {
@@ -516,8 +519,8 @@
       "keywords": [
         "브랜드 디자이너"
       ],
-      "listing_checked_at": "2026-12-29T13:37:32.140643+09:00",
-      "detail_checked_at": "2026-12-29T13:37:48.535639+09:00",
+      "listing_checked_at": "2026-12-30T08:59:57.439301+09:00",
+      "detail_checked_at": "2026-12-30T09:00:13.620909+09:00",
       "detail_status": "structured_available",
       "detail_text": "유원인터내셔널에서 정규직 신입·경력 채용을 진행합니다. 근무지는 서울 마포구 연남로3길 13 (연남동)이며, 자세한 조건은 공고를 통해 확인할 수 있습니다.",
       "jobposting": {
@@ -565,8 +568,8 @@
       "keywords": [
         "브랜드 디자이너"
       ],
-      "listing_checked_at": "2026-12-29T13:37:32.141048+09:00",
-      "detail_checked_at": "2026-12-29T13:37:49.660632+09:00",
+      "listing_checked_at": "2026-12-30T08:59:57.439662+09:00",
+      "detail_checked_at": "2026-12-30T09:00:14.729682+09:00",
       "detail_status": "error",
       "detail_text": "",
       "jobposting": null,
@@ -587,7 +590,7 @@
       "keywords": [
         "브랜드 디자이너"
       ],
-      "listing_checked_at": "2026-12-29T13:37:32.141797+09:00",
+      "listing_checked_at": "2026-12-30T08:59:57.440309+09:00",
       "detail_checked_at": null,
       "detail_status": "not_checked",
       "detail_text": "",
@@ -608,7 +611,7 @@
       "keywords": [
         "브랜드 디자이너"
       ],
-      "listing_checked_at": "2026-12-29T13:37:32.143677+09:00",
+      "listing_checked_at": "2026-12-30T08:59:57.442313+09:00",
       "detail_checked_at": null,
       "detail_status": "not_checked",
       "detail_text": "",
@@ -629,7 +632,7 @@
       "keywords": [
         "커머스 디자이너"
       ],
-      "listing_checked_at": "2026-12-29T13:37:33.083668+09:00",
+      "listing_checked_at": "2026-12-30T08:59:58.283180+09:00",
       "detail_checked_at": null,
       "detail_status": "not_checked",
       "detail_text": "",
@@ -650,7 +653,7 @@
       "keywords": [
         "커머스 디자이너"
       ],
-      "listing_checked_at": "2026-12-29T13:37:33.084120+09:00",
+      "listing_checked_at": "2026-12-30T08:59:58.283560+09:00",
       "detail_checked_at": null,
       "detail_status": "not_checked",
       "detail_text": "",
@@ -671,7 +674,7 @@
       "keywords": [
         "커머스 디자이너"
       ],
-      "listing_checked_at": "2026-12-29T13:37:33.084918+09:00",
+      "listing_checked_at": "2026-12-30T08:59:58.283933+09:00",
       "detail_checked_at": null,
       "detail_status": "not_checked",
       "detail_text": "",
@@ -692,7 +695,7 @@
       "keywords": [
         "커머스 디자이너"
       ],
-      "listing_checked_at": "2026-12-29T13:37:33.087882+09:00",
+      "listing_checked_at": "2026-12-30T08:59:58.286661+09:00",
       "detail_checked_at": null,
       "detail_status": "not_checked",
       "detail_text": "",
@@ -713,7 +716,7 @@
       "keywords": [
         "커머스 디자이너"
       ],
-      "listing_checked_at": "2026-12-29T13:37:33.088235+09:00",
+      "listing_checked_at": "2026-12-30T08:59:58.286958+09:00",
       "detail_checked_at": null,
       "detail_status": "not_checked",
       "detail_text": "",
@@ -734,7 +737,7 @@
       "keywords": [
         "커머스 디자이너"
       ],
-      "listing_checked_at": "2026-12-29T13:37:33.089019+09:00",
+      "listing_checked_at": "2026-12-30T08:59:58.287956+09:00",
       "detail_checked_at": null,
       "detail_status": "not_checked",
       "detail_text": "",
@@ -755,7 +758,7 @@
       "keywords": [
         "커머스 디자이너"
       ],
-      "listing_checked_at": "2026-12-29T13:37:33.090150+09:00",
+      "listing_checked_at": "2026-12-30T08:59:58.288927+09:00",
       "detail_checked_at": null,
       "detail_status": "not_checked",
       "detail_text": "",
@@ -776,7 +779,7 @@
       "keywords": [
         "커머스 디자이너"
       ],
-      "listing_checked_at": "2026-12-29T13:37:33.090544+09:00",
+      "listing_checked_at": "2026-12-30T08:59:58.289290+09:00",
       "detail_checked_at": null,
       "detail_status": "not_checked",
       "detail_text": "",
@@ -797,7 +800,7 @@
       "keywords": [
         "AI 디자이너"
       ],
-      "listing_checked_at": "2026-12-29T13:37:34.213164+09:00",
+      "listing_checked_at": "2026-12-30T08:59:59.384438+09:00",
       "detail_checked_at": null,
       "detail_status": "not_checked",
       "detail_text": "",
@@ -818,7 +821,7 @@
       "keywords": [
         "AI 디자이너"
       ],
-      "listing_checked_at": "2026-12-29T13:37:34.215883+09:00",
+      "listing_checked_at": "2026-12-30T08:59:59.386847+09:00",
       "detail_checked_at": null,
       "detail_status": "not_checked",
       "detail_text": "",
@@ -839,7 +842,7 @@
       "keywords": [
         "AI 크리에이터"
       ],
-      "listing_checked_at": "2026-12-29T13:37:35.279481+09:00",
+      "listing_checked_at": "2026-12-30T09:00:00.481038+09:00",
       "detail_checked_at": null,
       "detail_status": "not_checked",
       "detail_text": "",
@@ -860,7 +863,7 @@
       "keywords": [
         "AI 크리에이터"
       ],
-      "listing_checked_at": "2026-12-29T13:37:35.279880+09:00",
+      "listing_checked_at": "2026-12-30T09:00:00.481407+09:00",
       "detail_checked_at": null,
       "detail_status": "not_checked",
       "detail_text": "",
@@ -881,7 +884,7 @@
       "keywords": [
         "AI 크리에이터"
       ],
-      "listing_checked_at": "2026-12-29T13:37:35.280635+09:00",
+      "listing_checked_at": "2026-12-30T09:00:00.482096+09:00",
       "detail_checked_at": null,
       "detail_status": "not_checked",
       "detail_text": "",
@@ -902,33 +905,12 @@
       "keywords": [
         "AI 크리에이터"
       ],
-      "listing_checked_at": "2026-12-29T13:37:35.282881+09:00",
+      "listing_checked_at": "2026-12-30T09:00:00.484436+09:00",
       "detail_checked_at": null,
       "detail_status": "not_checked",
       "detail_text": "",
       "jobposting": null,
       "listing_excerpt": "스크랩 AI 영상 크리에이터(촬영·편집) / SNS 마케터 신입·경력 채용 ㈜아이디어퍼스트 서울 강남구 의료(병원분류별), 퍼포먼스마케터, 홍보, 채널관리자 즉시 지원 경력무관",
-      "category": "conditional",
-      "reason": "상세 접수상태·신입 조건·실제 근무지·업무 유사성 검증 필요"
-    },
-    {
-      "source": "jobkorea",
-      "id": "50527667",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50527667",
-      "title": "[구독자 700만/신입O] 유튜브 먹방·애니 영상편집자 채용 (AI 활용)",
-      "company": "㈜아카엔터테인먼트",
-      "location": "서울 용산구",
-      "career": "신입",
-      "deadline": "",
-      "keywords": [
-        "AI 크리에이터"
-      ],
-      "listing_checked_at": "2026-12-29T13:37:35.283979+09:00",
-      "detail_checked_at": null,
-      "detail_status": "not_checked",
-      "detail_text": "",
-      "jobposting": null,
-      "listing_excerpt": "신입 지원 가능 스크랩 [구독자 700만/신입O] 유튜브 먹방·애니 영상편집자 채용 (AI 활용) ㈜아카엔터테인먼트 서울 용산구 방송·케이블·프로덕션, 영상편집자, AI콘텐츠크리에이터 연봉 2,800~4,000만원 즉시 지원 신입·경력1년↑",
       "category": "conditional",
       "reason": "상세 접수상태·신입 조건·실제 근무지·업무 유사성 검증 필요"
     },
@@ -944,7 +926,7 @@
       "keywords": [
         "숏폼 디자이너"
       ],
-      "listing_checked_at": "2026-12-29T13:37:36.485489+09:00",
+      "listing_checked_at": "2026-12-30T09:00:01.751766+09:00",
       "detail_checked_at": null,
       "detail_status": "not_checked",
       "detail_text": "",
@@ -965,12 +947,33 @@
       "keywords": [
         "숏폼 디자이너"
       ],
-      "listing_checked_at": "2026-12-29T13:37:36.486264+09:00",
+      "listing_checked_at": "2026-12-30T09:00:01.752447+09:00",
       "detail_checked_at": null,
       "detail_status": "not_checked",
       "detail_text": "",
       "jobposting": null,
       "listing_excerpt": "스크랩 [숏폼영상편집] 퍼포먼스 광고대행사 콘텐츠 제작 파트 모집 ㈜깔깔마케팅 서울 구로구 광고·홍보·전시, 콘텐츠마케터, 영상디자이너, 영상편집자 연봉 ~3,000만원 즉시 지원 경력무관",
+      "category": "conditional",
+      "reason": "상세 접수상태·신입 조건·실제 근무지·업무 유사성 검증 필요"
+    },
+    {
+      "source": "jobkorea",
+      "id": "50611080",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50611080",
+      "title": "영상 제작 기획 PD·편집자 채용 (신입/경력, 강동구)",
+      "company": "에이원랩스튜디오",
+      "location": "서울 강동구",
+      "career": "경력무관",
+      "deadline": "",
+      "keywords": [
+        "숏폼 디자이너"
+      ],
+      "listing_checked_at": "2026-12-30T09:00:01.753454+09:00",
+      "detail_checked_at": null,
+      "detail_status": "not_checked",
+      "detail_text": "",
+      "jobposting": null,
+      "listing_excerpt": "스크랩 영상 제작 기획 PD·편집자 채용 (신입/경력, 강동구) 에이원랩스튜디오 서울 강동구 연예·엔터테인먼트, 콘텐츠마케터, 영상디자이너, PD·감독 연봉 2,700~3,200만원 즉시 지원 경력무관",
       "category": "conditional",
       "reason": "상세 접수상태·신입 조건·실제 근무지·업무 유사성 검증 필요"
     },
@@ -986,7 +989,7 @@
       "keywords": [
         "숏폼 디자이너"
       ],
-      "listing_checked_at": "2026-12-29T13:37:36.491760+09:00",
+      "listing_checked_at": "2026-12-30T09:00:01.757278+09:00",
       "detail_checked_at": null,
       "detail_status": "not_checked",
       "detail_text": "",
@@ -1007,7 +1010,7 @@
       "keywords": [
         "숏폼 디자이너"
       ],
-      "listing_checked_at": "2026-12-29T13:37:36.492182+09:00",
+      "listing_checked_at": "2026-12-30T09:00:01.757664+09:00",
       "detail_checked_at": null,
       "detail_status": "not_checked",
       "detail_text": "",
@@ -1028,7 +1031,7 @@
       "keywords": [
         "숏폼 디자이너"
       ],
-      "listing_checked_at": "2026-12-29T13:37:36.492577+09:00",
+      "listing_checked_at": "2026-12-30T09:00:01.757997+09:00",
       "detail_checked_at": null,
       "detail_status": "not_checked",
       "detail_text": "",
