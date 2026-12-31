@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T12:29:17.290326+09:00",
+  "generated_at": "2026-12-31T09:07:02.974274+09:00",
   "status": "collected",
   "sources": [
     {
       "source": "saramin",
-      "collected": 429,
+      "collected": 435,
       "requests_ok": 12,
       "status": "ok",
       "errors": []
     },
     {
       "source": "jobkorea",
-      "collected": 116,
+      "collected": 115,
       "requests_ok": 6,
       "status": "ok",
       "errors": [],
@@ -20,9 +20,9 @@
     }
   ],
   "counts": {
-    "collected": 545,
-    "candidates": 153,
-    "excluded": 392,
+    "collected": 550,
+    "candidates": 154,
+    "excluded": 396,
     "verified_recommendations": 0
   },
   "verification_note": "검색후보 및 상세 근거. 필수조건·업무 유사성은 브리핑에서 검증. 경로 미조회."
